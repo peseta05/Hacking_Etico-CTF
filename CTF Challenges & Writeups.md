@@ -77,8 +77,8 @@ Mis soluciones *CTF* (Capture The Flag):
 - [x] [Máquina Ober (Vulnyx)](https://unhackeretico-notes.blogspot.com/2026/12/maquina-ober-vulnyx.html) - Easy.
 - [x] [Máquina Call (Vulnyx)](https://unhackeretico-notes.blogspot.com/2026/12/maquina-call-vulnyx.html) - Easy.
 - [x] [Máquina Hidden (Vulnyx)](https://unhackeretico-notes.blogspot.com/2027/01/blog-post.html) - Easy.
-- Máquina Hook (Vulnyx) - Easy.
-<!-- - Máquina Flash (Vulnyx) - Easy. -->
+- [x] [Máquina Hook (Vulnyx)](https://unhackeretico-notes.blogspot.com/2027/01/maquina-hook-vulnyx.html) - Easy.
+- Máquina Flash (Vulnyx) - Easy.
 <!-- - Máquina Method (Vulnyx) - Easy. -->
 <!-- - Máquina Cibercamp (Vulnyx) - Easy. -->
 <!-- - Máquina Send (Vulnyx) - Easy. -->
